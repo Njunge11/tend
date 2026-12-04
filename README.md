@@ -11,8 +11,8 @@
 
 > [!WARNING]
 > **Deprecated.** This project was never released and is no longer being developed. I don't know
-> what I was thinking when I created it. Recent state-of-the-art models are capable enough that
-> you can simply set up scanners in a repo and prompt away to fix issues.
+> what I was thinking when I created it. With today's SOTA models, you can just set up scanners
+> in a repo and prompt the model to fix issues.
 
 > [!NOTE]
 > As with any tool that edits code, run it on a committed repo and review the changes.
