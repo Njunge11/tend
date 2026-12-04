@@ -5,15 +5,17 @@
 [![Coverage](https://img.shields.io/sonar/coverage/Njunge11_tend?server=https%3A%2F%2Fsonarcloud.io)](https://sonarcloud.io/summary/new_code?id=Njunge11_tend)
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=Njunge11_tend&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=Njunge11_tend)
 [![npm version](https://img.shields.io/npm/v/tend-cli)](https://www.npmjs.com/package/tend-cli)
-![status: alpha](https://img.shields.io/badge/status-alpha-yellow)
+![status: deprecated](https://img.shields.io/badge/status-deprecated-red)
 
 *Tend your code now so it never becomes an overgrown mess.*
 
+> [!WARNING]
+> **Deprecated.** This project was never released and is no longer being developed. I don't know
+> what I was thinking when I created it. Recent state-of-the-art models are capable enough that
+> you can simply set up scanners in a repo and prompt away to fix issues.
+
 > [!NOTE]
-> **Early days (v0.x).** tend works, but it's young — flags and config may still
-> change before 1.0. The fix sessions run on Claude via [Claude Code](https://www.anthropic.com/claude-code)
-> for now; support for other models is planned. As with any tool that edits code, run it on a
-> committed repo and review the changes. Feedback and issues are very welcome.
+> As with any tool that edits code, run it on a committed repo and review the changes.
 
 An open-source CLI that audits a JS/TS repo with standard scanners, then fixes the findings
 with parallel AI sessions in a safe **scan → fix → re-scan** loop. It never commits — fixes
@@ -101,11 +103,9 @@ While it runs, a live task tree; when it finishes, a summary (fixed / couldn't-f
 secrets, elapsed time, estimated AI cost & tokens) and a machine-readable `.tend/report.json`
 (each run is also archived under `.tend/runs/<id>/`). Pass `--plain` for line-per-event output in CI.
 
-## Status & contributing
+## Status
 
-tend is **pre-1.0 (v0.x)** — interfaces may change between releases, so pin a version if you
-need stability. Bug reports, ideas, and PRs are very welcome via
-[GitHub issues](../../issues).
+tend is deprecated and will not be maintained.
 
 ## License
 
